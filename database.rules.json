@@ -1,0 +1,53 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "rooms": {
+      "$room": {
+        ".read": "auth != null && (!data.exists() || data.child('owner').val() === auth.uid)",
+        ".write": "auth != null && ((!data.exists() && newData.child('owner').val() === auth.uid && $room.matches(/^[0-9]{6}$/)) || data.child('owner').val() === auth.uid)",
+        "owner": {
+          ".validate": "newData.isString() && (!data.exists() || newData.val() === data.val())"
+        },
+        "state": {
+          ".read": "auth != null",
+          ".validate": "newData.hasChildren(['phase','index','total','title'])"
+        },
+        "members": {
+          ".read": "auth != null",
+          "$uid": {
+            ".write": "auth != null && auth.uid === $uid && root.child('rooms').child($room).child('state').exists() && root.child('rooms').child($room).child('state/phase').val() !== 'ended' && newData.exists()",
+            ".validate": "newData.hasChildren(['name'])",
+            "name": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 24"
+            },
+            "$other": {
+              ".validate": false
+            }
+          }
+        },
+        "answers": {
+          "$uid": {
+            ".read": "auth != null && auth.uid === $uid",
+            "$i": {
+              ".write": "auth != null && auth.uid === $uid && !data.exists() && newData.exists() && root.child('rooms').child($room).child('members').child($uid).exists() && root.child('rooms').child($room).child('state/phase').val() === 'question' && now <= root.child('rooms').child($room).child('state/deadline').val() && $i === (root.child('rooms').child($room).child('state/index').val() + '')",
+              ".validate": "newData.hasChildren(['choice','at'])",
+              "choice": {
+                ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 3 && newData.val() % 1 === 0 && root.child('rooms').child($room).child('state/a').child(newData.val() + '').exists()"
+              },
+              "at": {
+                ".validate": "newData.isNumber() && newData.val() <= now"
+              },
+              "$other": {
+                ".validate": false
+              }
+            }
+          }
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
+    }
+  }
+}
