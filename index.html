@@ -14,20 +14,140 @@ section{border-color:#335760;background:#132d37}.event-hero{position:relative;is
 button{background:#98dccc;color:#08292c;border-color:#528581}button.secondary{background:#23444c;color:#e7f4f2}input,textarea{background:#0c222c;border-color:#466b72}.pill{border-color:#567d80;color:#c9e3e0}.eyebrow{color:#9bd9cf}.game{border-color:#3b646a}.game h2{color:#f4faf9}.lobby-title{font-size:clamp(25px,4vw,43px)!important;margin:8px 0 0!important}.lobby-grid .count{color:#eac58b}.timer{background:#0c252e;border-color:#8dd9c9}.bar{background:#294951}.bar span{background:linear-gradient(90deg,#5baba5,#a7e6cf)}.steps i{background:#3f6267}.steps i.active{background:#eac58b}.steps i.done{background:#8cddc5}.response{background:#0d252f}.note{background:#23454d;border-left:3px solid #c7aa77}.note b{color:#eac58b}.member{background:#25484e;border-color:#557d80}.status{background:#23464f}.rank{background:#20424a}.rank:first-child{background:#2e5054}.rank span{color:#b6e5dc}.rank:first-child b{color:#f2d59f}.resulttrack{background:#2a4950}.finish-message{color:#c6e1dc}.footer-event{font-size:10px;letter-spacing:.08em;font-weight:800;color:#a8ceca;display:inline-block;margin-bottom:5px}
 @media(max-width:620px){.event-header{gap:8px}.event-emblem{width:39px;height:39px}.event-emblem svg{width:30px;height:30px}.event-tag{padding:6px 7px;font-size:8px;letter-spacing:.05em}.event-tag span{font-size:13px}.event-hero{padding:24px 19px}.event-content{max-width:100%}.event-art{right:-24%;top:6%;width:75%;opacity:.19}.event-hero h1{font-size:clamp(38px,9vw,57px)}.event-hero .row{margin-top:14px}.event-hero .row button{min-width:100%}.event-rule{margin:19px 0 14px}}
 @media(min-width:900px){.projector .event-header{margin-bottom:8px}.projector .event-emblem{width:44px;height:44px}}
-</style></head><body><main><header class="event-header"><span class="event-lockup"><span class="event-emblem" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M24 38V10m0 3c-3-5-10-5-12 1-5 1-7 6-4 10-2 5 1 10 6 10 2 5 7 6 10 3m0-24c3-5 10-5 12 1 5 1 7 6 4 10 2 5-1 10-6 10-2 5-7 6-10 3M13 15c-1 4 2 7 5 7m-9 4c4-2 7-1 9 2m-4 6c0-3 2-5 5-5m16-14c1 4-2 7-5 7m9 4c-4-2-7-1-9 2m4 6c0-3-2-5-5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 38v5" stroke="#eac58b" stroke-width="2.5" stroke-linecap="round"/></svg></span><span class="event-lockup-text"><b>Strengthening Brain Death Diagnosis</b><small>A Practical Workshop 2026</small></span></span><span class="event-tag">INTERACTIVE QUIZ <span>2026</span></span></header><div id="app"></div><p id="error" class="error" role="alert"></p><footer><span class="footer-event">STRENGTHENING BRAIN DEATH DIAGNOSIS: A PRACTICAL WORKSHOP 2026</span><br>Educational activity only. Not a clinical certification checklist. Review against current local policy. No patient information. · v1.3</footer></main><script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script><script type="module">
+</style></head><body><main><header class="event-header"><span class="event-lockup"><span class="event-emblem" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M24 38V10m0 3c-3-5-10-5-12 1-5 1-7 6-4 10-2 5 1 10 6 10 2 5 7 6 10 3m0-24c3-5 10-5 12 1 5 1 7 6 4 10 2 5-1 10-6 10-2 5-7 6-10 3M13 15c-1 4 2 7 5 7m-9 4c4-2 7-1 9 2m-4 6c0-3 2-5 5-5m16-14c1 4-2 7-5 7m9 4c-4-2-7-1-9 2m4 6c0-3-2-5-5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 38v5" stroke="#eac58b" stroke-width="2.5" stroke-linecap="round"/></svg></span><span class="event-lockup-text"><b>Strengthening Brain Death Diagnosis</b><small>A Practical Workshop 2026</small></span></span><span class="event-tag">INTERACTIVE QUIZ <span>2026</span></span></header><div id="app"></div><p id="error" class="error" role="alert"></p><footer><span class="footer-event">STRENGTHENING BRAIN DEATH DIAGNOSIS: A PRACTICAL WORKSHOP 2026</span><br>Educational activity only. Not a clinical certification checklist. Review against current local policy. No patient information. · v1.4</footer></main><script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script><script type="module">
 const app=document.querySelector('#app'), err=document.querySelector('#error');
 const source='https://www.moh.gov.my/images/04-penerbitan/penerbitan-klinikal/Pemindahan-Tisu-Organ-dan-Sel/Malaysian_Consensus_Statement_on_Brain_Death_2024.pdf';
 const bank=[
-{q:'Under section 2.1 of the Malaysian 2024 consensus, what is the minimum duration of deep coma, apnoea and mechanical ventilation before assessment, assuming all other prerequisites are met?',a:['6 hours','12 hours','24 hours','48 hours'],k:1,t:30,e:'The text specifies at least 12 hours; the algorithm uses >12 hours. This is not the interval between assessments.',s:'Section 2.1 / Appendix 4'},
-{q:'A person properly certified brain dead is dead even if cardiac activity persists.',a:['True','False'],k:0,t:20,e:'Mechanical ventilation can support oxygenation and ongoing cardiac activity after neurological determination of death.',s:'Definition of brain death'},
-{q:'An adult being considered for brain death assessment has a core temperature of 34.5°C. What is the most appropriate action?',a:['Proceed with clinical testing','Perform apnoea testing alone','Certify using structural CT alone','Correct hypothermia and reassess prerequisites'],k:3,t:45,e:'Hypothermia is a reversible confounder and must be excluded before assessment.',s:'Section 2.2'},
-{q:'How many appropriately qualified NSR-accredited specialists are required for each assessment?',a:['One','Two','Three','Four'],k:1,t:20,e:'Each assessment requires two qualified specialists; the same pair may perform the repeat assessment.',s:'Sections 2.4 and 4'},
-{q:'In an adult without chronic CO₂ retention, which PaCO₂ threshold supports a positive apnoea test when respiratory effort is absent?',a:['≥45 mmHg','≥50 mmHg','≥60 mmHg','≥80 mmHg'],k:2,t:30,e:'The Malaysian statement specifies PaCO₂ ≥60 mmHg with no respiratory effort. Other prerequisites and safety requirements still apply.',s:'Section 2.3, apnoea test'},
-{q:'Apnoea testing is stopped for marked desaturation. PaCO₂ is 52 mmHg and no breathing was observed. How should the result be classified?',a:['Indeterminate','Positive','Negative, proving intact drive','Positive if cranial reflexes are absent'],k:0,t:45,e:'The CO₂ endpoint was not reached. Reassess safety and consider repeat or ancillary testing according to the guideline.',s:'Section 2.3, apnoea test'},
-{q:'A confirmed spinal reflex movement automatically excludes brain death.',a:['True','False'],k:1,t:20,e:'Spinally mediated movement can persist. If its origin is uncertain, further assessment is necessary.',s:'Section 2.3 / Appendix I'},
-{q:'What is the minimum interval between the first and repeat adult assessments in the Malaysian 2024 consensus?',a:['2 hours','4 hours','6 hours','24 hours'],k:2,t:20,e:'Adult reassessment is specified within 6–24 hours; paediatric requirements differ.',s:'Section 2.4'},
-{q:'An adult completes the first qualifying assessment at 09:00 and the second at 15:30. Which time applies for the certification of death?',a:['09:00','15:00','Ventilator disconnection','15:30'],k:3,t:45,e:'The second assessment completes certification in this scenario; delaying it beyond six hours does not backdate death.',s:'Section 2.4'},
-{q:'A patient has severe facial trauma that prevents reliable testing of a brainstem reflex. What does the Malaysian consensus strongly recommend?',a:['Omit the untestable reflex and certify','Use an appropriate ancillary test','Repeat the same untestable reflex only','Use structural CT alone to certify'],k:1,t:45,e:'Where a required reflex cannot be tested reliably, ancillary testing is strongly recommended; follow the full certification protocol.',s:'Section 2.3, pitfalls'}
+  {
+    "q": "A patient with devastating intracranial haemorrhage received a sedative with an expected half-life of 4 hours. Twenty hours have passed, but the patient has severe renal and hepatic dysfunction. Drug levels are unavailable. What is the best next step?",
+    "a": [
+      "Proceed after five nominal half-lives",
+      "Proceed if all cranial reflexes are absent",
+      "Defer until residual drug effect is adequately excluded",
+      "Use an apnoea test to exclude sedation"
+    ],
+    "k": 2,
+    "t": 50,
+    "e": "The five-half-life approach assumes drug clearance is not impaired. Organ dysfunction makes the usual half-life unreliable; absence of reflexes alone cannot exclude residual drug action.",
+    "s": "Appendix I: Drugs, pp. 23–24"
+  },
+  {
+    "q": "A patient with chronic CO₂ retention has a documented usual PaCO₂ of 54 mmHg. During a stable apnoea test there is no respiratory effort at PaCO₂ 68 mmHg. Under the Malaysian 2024 consensus, how should this result be interpreted?",
+    "a": [
+      "Positive because PaCO₂ exceeds 60 mmHg",
+      "The CO₂ rise is insufficient; the target is 74 mmHg",
+      "Positive because PaCO₂ exceeds baseline by 10 mmHg",
+      "Negative because the initial PaCO₂ exceeded 45 mmHg"
+    ],
+    "k": 1,
+    "t": 50,
+    "e": "The chronic lung disease exception uses a 20 mmHg increase from the established baseline. The rise here is 14 mmHg, so the endpoint has not yet been met. Continue only if safe and within protocol.",
+    "s": "Section 2.3: Apnoea test, p. 18"
+  },
+  {
+    "q": "After severe head trauma, cervical spine instability is confirmed. The other assessable brainstem reflexes are absent. How should the oculocephalic reflex be managed?",
+    "a": [
+      "Do not perform it; consider appropriate ancillary testing",
+      "Perform the manoeuvre with reduced rotation",
+      "Use a normal cervical collar during the manoeuvre",
+      "Record the reflex as absent based on caloric testing"
+    ],
+    "k": 0,
+    "t": 40,
+    "e": "A cervical injury makes head rotation unsafe. An unperformed reflex cannot be recorded as absent; ancillary investigation is strongly advised when a required reflex cannot be assessed.",
+    "s": "Section 2.3: Oculocephalic reflex and pitfalls, pp. 16–17"
+  },
+  {
+    "q": "An adult undergoes an apnoea test. Baseline PaCO₂ is 39 mmHg. At five minutes the patient develops marked desaturation; the test is stopped. An ABG taken at termination shows PaCO₂ 58 mmHg with no observed respiratory effort. What is the interpretation?",
+    "a": [
+      "Positive because the rise is almost 20 mmHg",
+      "Negative because desaturation indicates respiratory drive",
+      "Positive if all other brainstem reflexes are absent",
+      "Indeterminate because the required CO₂ endpoint was not reached"
+    ],
+    "k": 3,
+    "t": 45,
+    "e": "For an adult without chronic CO₂ retention, absent respiratory effort at this CO₂ level is insufficient. Terminate unsafe testing and consider repetition or ancillary assessment as appropriate.",
+    "s": "Section 2.3: Apnoea test interpretation, p. 18"
+  },
+  {
+    "q": "An adult with established irreversible brain injury has no cranial nerve responses. During repositioning, reproducible triple flexion of the leg occurs. The assessing team confirms that the response is spinal. What is its implication?",
+    "a": [
+      "It establishes preserved cortical motor function",
+      "It is compatible with brain death",
+      "It requires a longer observation interval in every case",
+      "It renders the apnoea test uninterpretable"
+    ],
+    "k": 1,
+    "t": 35,
+    "e": "Spinal motor circuits can remain active despite loss of brain function. A response reliably shown to be spinal does not exclude brain death; uncertain movements require further assessment.",
+    "s": "Section 2.3 and Appendix I: Motor responses, pp. 16, 23"
+  },
+  {
+    "q": "During an adult assessment, the right ear canal is obstructed by clotted blood after trauma. There is no ocular movement on right-sided caloric stimulation. Which interpretation is most appropriate?",
+    "a": [
+      "The absent response confirms right vestibular dysfunction of brainstem origin",
+      "A larger irrigation volume establishes a valid result",
+      "The result may be unreliable because delivery of the thermal stimulus is impaired",
+      "The left-sided result is sufficient to document bilateral absence"
+    ],
+    "k": 2,
+    "t": 40,
+    "e": "Blood or wax in the canal can blunt the thermal stimulus. Check the ear canal and assess whether the test can be performed reliably; an uninterpretable component may require ancillary investigation.",
+    "s": "Section 2.3: Vestibulo-ocular reflex, p. 17"
+  },
+  {
+    "q": "The first adult brain death assessment is completed at 08:00. Before the planned second assessment, irreversible asystole occurs at 12:35. What is the recorded time of death in this scenario?",
+    "a": [
+      "08:00",
+      "14:00",
+      "The planned time of the second assessment",
+      "12:35"
+    ],
+    "k": 3,
+    "t": 35,
+    "e": "If asystole occurs before the required second assessment, death is recorded at asystole rather than at the initial examination or planned reassessment.",
+    "s": "Section 2.4: Certification, p. 19"
+  },
+  {
+    "q": "An appropriate ancillary study supports brain death because a required reflex is untestable. All other feasible elements were completed during the first adult assessment. What remains necessary for certification?",
+    "a": [
+      "Repeat the feasible clinical tests and integrate the ancillary findings",
+      "Certify immediately at the time of the ancillary report",
+      "Repeat only the ancillary study after six hours",
+      "Repeat only the apnoea test and omit other feasible reflexes"
+    ],
+    "k": 0,
+    "t": 45,
+    "e": "The Malaysian consensus retains two assessments of the clinical components that can be performed. The ancillary evidence is considered together with the clinical findings at certification.",
+    "s": "Section 2.4: Ancillary testing and certification, p. 19"
+  },
+  {
+    "q": "A patient fulfils all clinical prerequisites. Four experienced NSR-accredited specialists are available. Two are directly involved in the organ transplantation team. Which pair should certify brain death?",
+    "a": [
+      "The two transplant-team specialists",
+      "One transplant-team specialist and one independent specialist",
+      "The two specialists not involved in transplantation",
+      "Any two, if their findings are independently recorded"
+    ],
+    "k": 2,
+    "t": 35,
+    "e": "Clinical competence does not remove the conflict of interest. Doctors involved in transplantation must not certify brain death.",
+    "s": "Recommendations 2–3, p. 14; Section 4, p. 21"
+  },
+  {
+    "q": "A pregnant patient at 28 weeks meets all prerequisites for brain death assessment. What is the appropriate distinction between assessment and possible continuation of somatic support?",
+    "a": [
+      "Defer assessment until delivery if fetal viability is established",
+      "Use the adult assessment; consider ongoing somatic support separately with family and ethics committee involvement",
+      "Use a modified neurological examination because of pregnancy",
+      "Require fetal demise before determining maternal brain death"
+    ],
+    "k": 1,
+    "t": 50,
+    "e": "Pregnancy does not change the adult neurological criteria. Continued somatic support for a viable fetus is a separate decision requiring consultation with immediate family and hospital ethics approval.",
+    "s": "Section 7: Brain death certification in pregnancy, p. 22"
+  }
 ];
 let questions=JSON.parse(localStorage.getItem('cq-bank')||'null')||bank;
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
